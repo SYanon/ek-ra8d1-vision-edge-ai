@@ -1,0 +1,33 @@
+# Files that e2 studio and the FSP generate inside a project folder
+Debug/
+Release/
+ra/
+ra_gen/
+ra_cfg/
+ra_cfg.txt
+.api_xml
+.clangd
+.secure_azone
+.secure_rzone
+.secure_xml
+*.pincfg
+JLinkLog.log
+*.jlink
+.metadata/
+
+# PC build of the simulator and the tests
+host/out/
+
+# Results of the comparison with TensorFlow Lite Micro
+ml/tflm_compare/out/
+
+# Archives made by tools/package.py
+dist/
+
+# Tool and system leftovers
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+._*
+__MACOSX/
